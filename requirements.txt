@@ -1,0 +1,10 @@
+python-telegram-bot
+gspread
+oauth2client
+groq
+pandas
+matplotlib
+seaborn
+gtts
+fpdf
+openpyxl
